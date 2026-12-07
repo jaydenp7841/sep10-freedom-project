@@ -61,4 +61,4 @@ Topic: **Medical Practice**
   * These UV light bandages use far-uv-light (non harmful to skill) through micro led's to disinfect wounds
   * They would use enzymes detectors to determine when bacteria is near and when to turn the light on
   * This works because bacteria produce a specific enzyme that we can detect for and use that is a queue to turn it off and on
-* 
+ 
