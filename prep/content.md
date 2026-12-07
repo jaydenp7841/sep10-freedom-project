@@ -50,5 +50,5 @@ Topic: **Medical Practice**
   * The access is only temporary and the drill should not be used multiple times in one day.
     
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Immune system building injection
+  * Inject a dissolving hydrogel (a gel that slowly dissolves and releases whatever was inside it slowly) into your body containing multiple weak common diseases to slowly train your immune system over the course of weeks/months 
