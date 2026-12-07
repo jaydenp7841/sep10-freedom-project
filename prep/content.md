@@ -51,4 +51,14 @@ Topic: **Medical Practice**
     
 ## Part B: possible future technology
 * Immune system building injection
-  * Inject a dissolving hydrogel (a gel that slowly dissolves and releases whatever was inside it slowly) into your body containing multiple weak common diseases to slowly train your immune system over the course of weeks/months 
+  * Inject a dissolving hydrogel (a gel that slowly dissolves and releases whatever was inside it slowly) into your body containing multiple weak common diseases to slowly train your immune system over the course of weeks/months.
+  * it would train your general immune system instead of focusing on one specific disease or virus (not a vaccine as it focuses on improving your bodies immune system as a whole)
+* Improved Iv tubes
+  * The problem that these tubes fix is that the patients movement is heavily limited and that these tubes are slow at giving medicine
+  * These new tubes are a lot more flexible allowing the patient to move more freely without the risk of having the machine stop working
+  * These tubes also deliver medicine at a faster rate so patients can be treated faster and the risk of the disease developing during treatment is less likely
+* UV light bandages
+  * These UV light bandages use far-uv-light (non harmful to skill) through micro led's to disinfect wounds
+  * They would use enzymes detectors to determine when bacteria is near and when to turn the light on
+  * This works because bacteria produce a specific enzyme that we can detect for and use that is a queue to turn it off and on
+* 
